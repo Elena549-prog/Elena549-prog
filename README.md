@@ -10,4 +10,4 @@ I like turning messy, real-world data into tools people actually use, and I buil
 - 🩺 **[Zebrio](https://github.com/Elena549-prog/Zebrio_Diagnostic_Clinical_Decision_Support)**: prototype clinical decision support with a traceable diagnosis tree and sourced evidence.
 - 📈 **[Strategy Auditor](https://github.com/Elena549-prog/Hackathon_neatlogs)**: a multi-agent system that backtests trading ideas and returns an evidence-backed verdict.
 
-MSc Data Science & Business Analytics · SAFe POPM · German, English, Spanish
+MSc Data Science & Business Analytics · SAFe POPM · German, English, Spanish, Mandarin
